@@ -1,0 +1,1 @@
+"""Aplicación Sport Triple Jump."""
